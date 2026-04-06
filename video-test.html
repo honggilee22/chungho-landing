@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>영상으로 보는 제품홍보</title>
+  <style>
+    :root {
+      --bg: #f3f3f3;
+      --surface: #ffffff;
+      --text: #111111;
+      --muted: #767676;
+      --line: #e5e5e5;
+      --max: 430px;
+    }
+
+    * {
+      box-sizing: border-box;
+    }
+
+    html, body {
+      margin: 0;
+      padding: 0;
+      background: var(--bg);
+      color: var(--text);
+      font-family: "Malgun Gothic", "Apple SD Gothic Neo", sans-serif;
+    }
+
+    body {
+      padding: 18px 12px 40px;
+    }
+
+    .page {
+      max-width: var(--max);
+      margin: 0 auto;
+    }
+
+    #main_video {
+      padding: 18px 16px 24px;
+      border: 1px solid var(--line);
+      border-radius: 20px;
+      background: var(--surface);
+      box-shadow: 0 10px 26px rgba(0, 0, 0, 0.05);
+    }
+
+    #main_video header {
+      margin-bottom: 16px;
+    }
+
+    #main_video h2 {
+      margin: 0;
+      font-size: 22px;
+      line-height: 1.25;
+      font-weight: 800;
+      letter-spacing: -0.04em;
+    }
+
+    #main_video_bx {
+      margin: 0;
+      padding: 0;
+      list-style: none;
+    }
+
+    #main_video_bx li + li {
+      margin-top: 18px;
+      padding-top: 18px;
+      border-top: 1px solid #f0f0f0;
+    }
+
+    #main_video_bx iframe {
+      display: block;
+      width: 100%;
+      aspect-ratio: 16 / 9;
+      border: 0;
+      border-radius: 14px;
+      background: #000000;
+    }
+
+    .v_tit,
+    .v_date {
+      display: block;
+    }
+
+    .v_tit {
+      margin-top: 10px;
+      font-size: 15px;
+      line-height: 1.45;
+      font-weight: 700;
+      letter-spacing: -0.03em;
+    }
+
+    .v_date {
+      margin-top: 4px;
+      font-size: 12px;
+      line-height: 1.4;
+      color: var(--muted);
+    }
+  </style>
+</head>
+<body>
+  <div class="page">
+    <section id="main_video" class="main_section">
+      <header>
+        <h2>영상으로 보는 제품홍보</h2>
+      </header>
+
+      <ul id="main_video_bx">
+        <li>
+          <iframe
+            src="https://www.youtube.com/embed/zBnbFMhgGp0?si=n_u263tMDb_mDCEu"
+            title="청호나이스 직수냉온정수기 뉴러블리트리"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+          <span class="v_tit">청호나이스 직수냉온정수기 뉴러블리트리</span>
+          <span class="v_date">2024-07-08 16:31:11</span>
+        </li>
+
+        <li>
+          <iframe
+            src="https://www.youtube.com/embed/GCZxQ_xEeW8?si=1G-tC1_JfsYL_qWY"
+            title="청호나이스 아이스트리플리 얼음정수기"
+            frameborder="0"
+            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+            allowfullscreen>
+          </iframe>
+          <span class="v_tit">청호나이스 아이스트리플리 얼음정수기</span>
+          <span class="v_date">2024-07-08 16:29:23</span>
+        </li>
+      </ul>
+    </section>
+  </div>
+</body>
+</html>
